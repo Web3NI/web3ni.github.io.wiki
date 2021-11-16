@@ -9,10 +9,12 @@ Dos formas:
 
 ![Realizando un fork](images/realizando-fork.png)
 
+---
 2- Si tenemos más de una cuenta, nos pregunta donde deseamos crear el fork. En este caso, seleccionamos nuestra cuenta personal.
 
 ![Ubicación del fork](images/ubicacion-fork.png)
 
+---
 3- Una vez realizado el fork, vemos que contamos con una copia del repositorio en nuestra cuenta personal indicado por el mensaje: **forked from: Web3NI/web3ni.github.io** 
 
 ![Fork listo](images/fork-listo.png)

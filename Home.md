@@ -1,1 +1,3 @@
-Welcome to the web3ni.github.io wiki!
+¡Bienvenido al wiki de web3ni.github.io!
+
+[¿Cómo editar contenido?](¿Cómo editar contenido?)

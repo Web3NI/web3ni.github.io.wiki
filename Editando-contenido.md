@@ -3,26 +3,28 @@
 > Si ya cuentas con experiencia en Github, favor saltarse esta sección y ver la sección de [buenas prácticas](buenas-practicas.md).
 
 Dos formas:
-1. Si aun no es miembro del repositorio, se puede contribuir haciendo un **fork** del repositorio, editando y realizando un pull request.
+1. Si aun no es miembro del repositorio, se puede contribuir haciendo un **fork** del repositorio, editando y realizando un pull request. 
 2. Si ya es miembro del repositorio, se edita en un branch aparte y realiza un pull request.
 
 # Realizando un fork
+## Creamos el fork
 1- Entrando al repositorio [web3ni.github.io](https://github.com/Web3NI/web3ni.github.io) hacemos click en el botón derecho de **Fork**
 
 ![Realizando un fork](images/realizando-fork.png)
 
----
+
 2- Si tenemos más de una cuenta, nos pregunta donde deseamos crear el fork. En este caso, seleccionamos nuestra cuenta personal.
 
 ![Ubicación del fork](images/ubicacion-fork.png)
 
----
+
+## Editamos nuestra copia del sitio web ubicado en nuestro repositorio
 3- Una vez realizado el fork, vemos que contamos con una copia del repositorio en nuestra cuenta personal indicado por el mensaje: **forked from: Web3NI/web3ni.github.io** 
 
 
 ![Fork listo](images/fork-listo.png)
 
----
+
 4- Ahora podemos editar en nuestra copia del sitio web haciendo click en el botón de edición:
 
 ![Edición Readme.md](images/edicion-readme.png)
@@ -33,7 +35,7 @@ Con esto se nos abre el modo de edición. El contenido lo editamos utilizando [M
 
 ![Edición Readme.md](images/edicion-readme-2.png)
 
----
+
 5- Una vez que hayamos realizado los cambios, vamos a la parte inferior de la página de edición y vemos que nos da opción para **Commit changes**. 
 
 Aquí es donde **comentamos** sobre los cambios que estamos proponiendo. El mensaje y descripción deben de contener suficiente información para dar a entender los cambios que estamos solicitando realizar.
@@ -47,7 +49,7 @@ Aquí es donde **comentamos** sobre los cambios que estamos proponiendo. El mens
 
 Con esto hemos realizado cambios a **nuestra copia** del sitio web. Ahora necesitamos enviar estos cambios al **repositorio original** para que queden publicada.
 
----
+## Realizamos pull request para enviar nuestros cambios al repositorio del sitio web original
 6- Ahora que realizamos cambios en nuestro repositorio que contiene una copia del sitio web, es momento de proponer estos cambios para que sean incorporados en el sitio web principal. 
 
 Para esto realizamos un **pull request**, que es básicamente una solicitud para copiar los cambios de nuestro repositorio personal hacia el repositorio original.
@@ -59,8 +61,6 @@ Revisando nuestro repositorio personal vemos ahora que tenemos un cambio nuevo c
 Para realizar el **Pull request** hacemos click en **Contribute** y después en **Open pull request**.
 
 ![Open pull request](images/open-pull-request.png)
-
----
 
 7- Cuando abrimos el **pull request** vemos un resumen de los cambios. 
 
@@ -79,7 +79,7 @@ Nos abre para agregar comentarios adicionales si queremos agregar algo adicional
 
 ![Create pull request](images/create-pull-request-2.png)
 
----
-8- Con eso queda listo el pull request, a los administradores del sitio web les llega la solicitud del pull request, revisar los cambios realizados, comentar sobre ese pull request por si se requiere mayor aclaración y finalmente aprobar los cambios para incorporarlos en el sitio web.
+## Seguimiento del pull request
+8- Con eso queda listo el pull request, a los administradores del sitio web les llega la solicitud del pull request, revisar los cambios realizados, pueden comentar sobre ese pull request por si se requiere mayor aclaración y finalmente aprobar los cambios para incorporarlos en el sitio web.
 
 ![Pull request listo](images/pull-request-listo.png)

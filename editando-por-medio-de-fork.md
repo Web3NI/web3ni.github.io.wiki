@@ -2,11 +2,12 @@
 > Nota: Esta guía fue hecha para explicarle a las personas que aun no tienen mucha experiencia utilizando Github sobre cómo proponer cambios al sitio web.
 > Si ya cuentas con experiencia en Github, favor saltarse esta sección y ver la sección de [buenas prácticas](buenas-practicas.md).
 
-Dos formas:
-1. Si aun no es miembro del repositorio, se puede contribuir haciendo un **fork** del repositorio, editando y realizando un pull request. 
-2. Si ya es miembro del repositorio, se edita en un branch aparte y realiza un pull request.
+Dos formas para editar contenido. Abajo se describe el método para personas que deseen contribuir pero aun no son miembros de este repositorio. Para los miembros del repositorio, se detalla en la página [editando en un branch](editando-en-un-branch.md)
+
 
 # Realizando un fork
+En resumen, se puede contribuir haciendo un **fork** del repositorio, editando y realizando un pull request para proponer los cambios. 
+
 ## Creamos el fork
 1- Entrando al repositorio [web3ni.github.io](https://github.com/Web3NI/web3ni.github.io) hacemos click en el botón derecho de **Fork**
 

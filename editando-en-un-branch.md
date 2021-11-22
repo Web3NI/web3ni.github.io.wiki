@@ -1,0 +1,1 @@
+Si ya es miembro del repositorio, se edita en un branch aparte y realiza un pull request.

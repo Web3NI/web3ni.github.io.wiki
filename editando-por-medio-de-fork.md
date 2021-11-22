@@ -11,9 +11,6 @@ En resumen, se puede contribuir haciendo un **fork** del repositorio, editando y
 ## Creamos el fork
 1- Entrando al repositorio [web3ni.github.io](https://github.com/Web3NI/web3ni.github.io) hacemos click en el botón derecho de **Fork**
 
-<kbd>
-<img src="images/realizando-fork.png" />
-</kbd>
 
 |![Realizando un fork](images/realizando-fork.png)|
 |-|
@@ -23,25 +20,29 @@ En resumen, se puede contribuir haciendo un **fork** del repositorio, editando y
 
 2- Si tenemos más de una cuenta, nos pregunta donde deseamos crear el fork. En este caso, seleccionamos nuestra cuenta personal.
 
-> ![Ubicación del fork](images/ubicacion-fork.png)
+|![Ubicación del fork](images/ubicacion-fork.png)|
+|-|
 
 
 ## Editamos nuestra copia del sitio web ubicado en nuestro repositorio
 3- Una vez realizado el fork, vemos que contamos con una copia del repositorio en nuestra cuenta personal indicado por el mensaje: **forked from: Web3NI/web3ni.github.io** 
 
 
-> ![Fork listo](images/fork-listo.png)
+|![Fork listo](images/fork-listo.png)|
+|-|
 
 
 4- Ahora podemos editar en nuestra copia del sitio web haciendo click en el botón de edición:
 
-> ![Edición Readme.md](images/edicion-readme.png)
+|![Edición Readme.md](images/edicion-readme.png)|
+|-|
 
 > Nota: El contenido del sitio web se encuentra bajo el directorio **/docs**. Como manera de ejemplo, editaremos el archivo **README** el cual no forma parte del sitio web, pero igualmente el procedimiento para editar y publicar cualquier archivo del repositorio es el mismo.
 
 Con esto se nos abre el modo de edición. El contenido lo editamos utilizando [Markdown](https://platzi.com/tutoriales/1650-prework/5836-guia-de-uso-de-markdown-herramienta-de-conversion-de-texto-a-html/) que es una forma sencilla de darle formato a páginas web:
 
-> ![Edición Readme.md](images/edicion-readme-2.png)
+|![Edición Readme.md](images/edicion-readme-2.png)|
+|-|
 
 ## Guardamos los cambios con un commit
 
@@ -54,7 +55,8 @@ Aquí es donde **comentamos** sobre los cambios que estamos proponiendo. El mens
 3. **Branch**: Dónde estamos sugiriendo el cambio. En este caso y en la mayoría de ediciones pequeñas se estará haciendo commit en el branch **main**. Si estaremos realizando distintos cambios en distintas secciones, es buena práctica trabajarlos en distintos "branches" o ramas. Ver la sección de [buenas prácticas](buenas-practicas.md) para más información.
 4. **Commit**: Realizamos el "commit" de los cambios, con esto queda n guardados los cambios realizados.
 
-> ![Realizar commit](images/commit.png)
+|![Realizar commit](images/commit.png)|
+|-|
 
 Con esto hemos realizado cambios a **nuestra copia** del sitio web. Ahora necesitamos enviar estos cambios al **repositorio original** para que queden publicada.
 
@@ -65,15 +67,18 @@ Para esto realizamos un **pull request**, que es básicamente una solicitud para
 
 Revisando nuestro repositorio personal vemos ahora que tenemos un cambio nuevo con el mensaje: "this branch is **1 commit ahead of Web3NI:main**". Básicamente esto dice que tenemos un cambio realizado ("commit") en nuestro repositorio que no se encuentra en el repositorio principal.
 
-> ![](images/commit-ahead.png)
+|![](images/commit-ahead.png)|
+|-|
 
 Para realizar el **Pull request** hacemos click en **Contribute** y después en **Open pull request**.
 
-> ![Open pull request](images/open-pull-request.png)
+|![Open pull request](images/open-pull-request.png)|
+|-|
 
 7- Cuando abrimos el **pull request** vemos un resumen de los cambios. 
 
-> ![Create pull request](images/create-pull-request.png)
+|![Create pull request](images/create-pull-request.png)|
+|-|
 
 Revisamos que:
 1. Estaremos realizando un pull reqest desde nuestro repositorio personal hacia el repositorio original del sitio web de Web3NI.
@@ -86,9 +91,11 @@ Una vez que todo está correcto:
 
 Nos abre para agregar comentarios adicionales si queremos agregar algo adicional como información de los cambios propuestos.
 
-> ![Create pull request](images/create-pull-request-2.png)
+|![Create pull request](images/create-pull-request-2.png)|
+|-|
 
 ## Seguimiento del pull request
 8- Con eso queda listo el pull request, a los administradores del sitio web les llega la solicitud del pull request, revisar los cambios realizados, pueden comentar sobre ese pull request por si se requiere mayor aclaración y finalmente aprobar los cambios para incorporarlos en el sitio web.
 
-> ![Pull request listo](images/pull-request-listo.png)
+|![Pull request listo](images/pull-request-listo.png)|
+|-|

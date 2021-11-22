@@ -4,5 +4,5 @@
 # Inicio
 
 ## Índice
-1. [Editando contenido](editando-por-medio-de-fork.md)
+1. [Editando contenido](editando-por-medio-de-fork)
 

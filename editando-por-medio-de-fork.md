@@ -36,6 +36,7 @@ Con esto se nos abre el modo de edición. El contenido lo editamos utilizando [M
 
 ![Edición Readme.md](images/edicion-readme-2.png)
 
+## Guardamos los cambios con un commit
 
 5- Una vez que hayamos realizado los cambios, vamos a la parte inferior de la página de edición y vemos que nos da opción para **Commit changes**. 
 
@@ -50,7 +51,7 @@ Aquí es donde **comentamos** sobre los cambios que estamos proponiendo. El mens
 
 Con esto hemos realizado cambios a **nuestra copia** del sitio web. Ahora necesitamos enviar estos cambios al **repositorio original** para que queden publicada.
 
-## Realizamos pull request para enviar nuestros cambios al repositorio del sitio web original
+## Proponemos nuestros cambios al repositorio original del sitio web por medio de un pull request
 6- Ahora que realizamos cambios en nuestro repositorio que contiene una copia del sitio web, es momento de proponer estos cambios para que sean incorporados en el sitio web principal. 
 
 Para esto realizamos un **pull request**, que es básicamente una solicitud para copiar los cambios de nuestro repositorio personal hacia el repositorio original.

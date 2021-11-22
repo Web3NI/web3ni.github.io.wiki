@@ -1,3 +1,8 @@
 ¡Bienvenido al wiki de web3ni.github.io!
 
-[¿Cómo editar contenido?](Editando contenido)
+
+# Inicio
+
+## Índice
+1. [Editando contenido](editando-por-medio-de-fork.md)
+

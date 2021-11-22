@@ -23,12 +23,12 @@ En resumen, se puede contribuir haciendo un **fork** del repositorio, editando y
 3- Una vez realizado el fork, vemos que contamos con una copia del repositorio en nuestra cuenta personal indicado por el mensaje: **forked from: Web3NI/web3ni.github.io** 
 
 
-![Fork listo](images/fork-listo.png)
+> ![Fork listo](images/fork-listo.png)
 
 
 4- Ahora podemos editar en nuestra copia del sitio web haciendo click en el botón de edición:
 
-![Edición Readme.md](images/edicion-readme.png)
+> ![Edición Readme.md](images/edicion-readme.png)
 
 > Nota: El contenido del sitio web se encuentra bajo el directorio **/docs**. Como manera de ejemplo, editaremos el archivo **README** el cual no forma parte del sitio web, pero igualmente el procedimiento para editar y publicar cualquier archivo del repositorio es el mismo.
 

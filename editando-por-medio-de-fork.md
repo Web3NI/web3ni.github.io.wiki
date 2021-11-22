@@ -11,7 +11,9 @@ En resumen, se puede contribuir haciendo un **fork** del repositorio, editando y
 ## Creamos el fork
 1- Entrando al repositorio [web3ni.github.io](https://github.com/Web3NI/web3ni.github.io) hacemos click en el botón derecho de **Fork**
 
-> ![Realizando un fork](images/realizando-fork.png)
+|![Realizando un fork](images/realizando-fork.png)|
+| ------- |
+
 
 
 2- Si tenemos más de una cuenta, nos pregunta donde deseamos crear el fork. En este caso, seleccionamos nuestra cuenta personal.
